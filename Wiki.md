@@ -26,7 +26,7 @@ This week:
 Next Week:
 - Implement Function struct;
 - Implement composite function plotter;
-- Add time parameter to function plotter;
+- Add time parameter to function plotter.
 
 ## Week 3
 Delayed to week 4.
@@ -62,11 +62,11 @@ This week:
 ![week5](https://github.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/blob/master/weeks/week5.gif)
 
 - Implemented new type of plotter, predicate plotter;
-- Implemented plotter swap on key 'k';
+- Implemented plotter swap on key 'k'.
 ![week5_1](https://github.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/blob/master/weeks/week5_1.gif)
 
 Next week:
-- Implement parameterization plotter;
+- Implement parameterization plotter.
 
 ## Week 6
 - Fixed window scaling;
@@ -79,4 +79,13 @@ Next week:
 
 Next week: 
 - Implement simple user interface;
-- Implement parser(maybe);
+- Implement parser(maybe).
+
+## Week 7
+This week:
+- Implemented user interface;
+- Implemented fullscreen feature;
+- Added new functions.
+
+![week7_1](https://github.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/blob/master/weeks/week7_1.gif)
+![week7_2](https://github.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/blob/master/weeks/week7_2.png)
