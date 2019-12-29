@@ -65,4 +65,15 @@ This week:
 - Implemented plotter swap on key 'k';
 ![week5_1](https://github.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/blob/master/weeks/week5_1.gif)
 
+Next week:
+- Implement parameterization plotter;
+
+## Week 6
+- Fixed window scaling;
+- Refactored main file;
+- Implemented parameterization plotter;
+- Implemented new feature: Change plotters using key 'k' (cyclic swap);
+- Implemented function plot swap using key 'n'.
+
+![week6](https://github.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/blob/master/weeks/week6.gif)
 
