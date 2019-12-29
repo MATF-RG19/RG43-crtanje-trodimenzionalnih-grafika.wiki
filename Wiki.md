@@ -75,7 +75,9 @@ This week:
 - Implemented light and materials:
     * Graph points have color based on z-coordinate value where high value has red color and low value has blue 
       color using formula: 
-    <a href="https://www.codecogs.com/eqnedit.php?latex=p&space;=&space;\frac{2\cdot&space;tg(z)}{\pi&space;}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?p&space;=&space;\frac{2\cdot&space;tg(z)}{\pi&space;}" title="p = \frac{2\cdot tg(z)}{\pi }" /></a> function to convert R to [-1, 1] where red = p and blue = 1 - p;
+    <a href="https://www.codecogs.com/eqnedit.php?latex=p&space;=&space;\frac{2\cdot&space;tg(z)}{\pi&space;}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?p&space;=&space;\frac{2\cdot&space;tg(z)}{\pi&space;}" title="p = \frac{2\cdot tg(z)}{\pi }" /></a> 
+    * This formula converts R to [-1, 1] 
+    * red = p and blue = 1 - p;
 
 ![week5](https://github.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/blob/master/weeks/week5.gif)
 
