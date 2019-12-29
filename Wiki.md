@@ -74,7 +74,7 @@ This week:
 - Grid can now be turned on/off using key 'g';
 - Implemented light and materials:
     * Graph points have color based on z-coordinate value where high value has red color and low value has blue 
-      color Using p = 2*/pi*tan(z) function to convert R to [-1, 1] where red = p and blue = 1 - p;
+      color Using _p = 2*/pi*tan(z)_ function to convert R to [-1, 1] where red = p and blue = 1 - p;
 
 ![week5](https://github.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/blob/master/weeks/week5.gif)
 
