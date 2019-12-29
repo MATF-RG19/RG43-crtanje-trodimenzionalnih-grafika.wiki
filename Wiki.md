@@ -106,3 +106,5 @@ This week:
 
 ![week7_1](https://github.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/blob/master/weeks/week7_1.gif)
 ![week7_2](https://github.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/blob/master/weeks/week7_2.png)
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=z&space;=&space;x" target="_blank"><img src="https://latex.codecogs.com/gif.latex?z&space;=&space;x" title="z = x" /></a>
