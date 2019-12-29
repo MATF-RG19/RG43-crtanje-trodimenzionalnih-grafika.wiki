@@ -7,7 +7,7 @@ Graph 3D plotter inspired by Desmos 2D graphing calculator. Program can plot any
 This week:
 - Created template for main file;
 - Created Makefile;
-- Implemented support classes (utility namespace ~ Vector);
+- Implemented support classes: utility::Vector (3D vector);
 - Implemented camera that moves on pressed keys 'A', 'W', 'S', 'D', zooms in on pressed key 'Z' and zooms out on pressed key 'X'. Camera movement is implemented using sphere parameterization:
     * x = cos(alpha)*cos(beta)*distance;
     * z = cos(alpha)*sin(beta)*distance;
