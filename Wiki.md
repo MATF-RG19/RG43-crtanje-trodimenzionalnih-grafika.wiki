@@ -6,9 +6,13 @@ Graph 3D plotter inspired by Desmos 2D graphing calculator. Program can plot any
 ## Week 1
 This week:
 - Created template for main file;
-- Created simple Makefile;
+- Created Makefile;
 - Implemented support classes (utility namespace ~ Vector);
-- Implemented camera class that moves on A, W, S, D, zooms in on Z and zooms out on X;
+- Implemented camera that moves on A, W, S, D, zooms in on Z and zooms out on X. Camera movement is implemented using sphere parameterization:
+        x = cos(alpha)*cos(beta)*distance;
+        z = cos(alpha)*sin(beta)*distance;
+        y = sin(alpha)*distance;   
+
 - Created colors header file with list of macro colors.
 - Implemented axis and grid draw function.
 
