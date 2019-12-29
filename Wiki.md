@@ -58,7 +58,7 @@ This week:
 - Modified plotter to plot functions using array of lambda functions;
 - Added time parameter to function plotter: 
     * z-coordinate is not calculated as z = f(x, y, t),
-    * parameter t belongs to interval [-1, 1]. 
+    * parameter t belongs to interval [-1, 1];
 - Fixed some camera bugs.
 
 ![week3](https://github.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/blob/master/weeks/week3.gif)
@@ -72,7 +72,9 @@ Next week:
 This week:
 - Replaced old plotter with new plotter that is based on lesson 5. This makes function graph triangulation easier. No changes to plotter grid except color or grid;
 - Grid can now be turned on/off using key 'g';
-- Implemented light and materials. Graph points have color based on Z coordinate value where high value has red color and low value has blue color. Using 2*/pi*tg(|x|) function to convert R to [0, 1];
+- Implemented light and materials:
+    * Graph points have color based on Z coordinate value where high value has red color and low value has blue 
+      color Using p = 2*/pi*tan(x) function to convert R to [-1, 1] where red = p and blue = 1 - p;
 
 ![week5](https://github.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/blob/master/weeks/week5.gif)
 
