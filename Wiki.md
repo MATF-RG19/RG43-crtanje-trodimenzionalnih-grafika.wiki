@@ -57,7 +57,7 @@ This week:
 - Implemented timer;
 - Modified plotter to plot functions using array of lambda functions;
 - Added time parameter to function plotter: 
-    * z-coordinate is not calculated as <a href="https://www.codecogs.com/eqnedit.php?latex=z&space;=&space;f(x,&space;y,&space;t)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?z&space;=&space;f(x,&space;y,&space;t)" title="z = f(x, y, t)" /></a>,
+    * <a href="https://www.codecogs.com/eqnedit.php?latex=z&space;=&space;f(x,&space;y,&space;t)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?z&space;=&space;f(x,&space;y,&space;t)" title="z = f(x, y, t)" /></a>,
     * <a href="https://www.codecogs.com/eqnedit.php?latex=t&space;\in&space;[-1,&space;1]" target="_blank"><img src="https://latex.codecogs.com/gif.latex?t&space;\in&space;[-1,&space;1]" title="t \in [-1, 1]" /></a>;
 - Fixed some camera bugs.
 
