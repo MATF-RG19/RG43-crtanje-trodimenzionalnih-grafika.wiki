@@ -81,7 +81,9 @@ This week:
 
 ![week5](https://github.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/blob/master/weeks/week5.gif)
 
-- Implemented new type of plotter, predicate plotter;
+- Implemented new type of plotter, predicate plotter:
+    * <a href="https://www.codecogs.com/eqnedit.php?latex=pred&space;:&space;R^4&space;\rightarrow&space;[0,&space;1]" target="_blank"><img src="https://latex.codecogs.com/gif.latex?pred&space;:&space;R^4&space;\rightarrow&space;[0,&space;1]" title="pred : R^4 \rightarrow [0, 1]" /></a>
+    * Predicate function takes three parameters and plots small cube if result is 1;
 - Implemented plotter swap on key 'K'.
 ![week5_1](https://github.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/blob/master/weeks/week5_1.gif)
 
