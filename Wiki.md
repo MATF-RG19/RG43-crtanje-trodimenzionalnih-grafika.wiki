@@ -43,7 +43,7 @@ Next Week:
 Delayed to week 4.
 
 This Week:
-- Implemented Composite Function plotter;
+- Implemented Composite Function plotter. Each Function class is defined by its function and plot interval range. 
 - Didn't add time parameter to function plotter. 
 
 Next Week:
