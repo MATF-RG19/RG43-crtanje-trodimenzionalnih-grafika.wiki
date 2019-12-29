@@ -92,6 +92,7 @@ Next week:
 - Implement parameterization plotter.
 
 ## Week 6
+- Optimized code (Predicate plotter can be more precise now);
 - Fixed window scaling;
 - Refactored main file;
 - Implemented parameterization plotter;
