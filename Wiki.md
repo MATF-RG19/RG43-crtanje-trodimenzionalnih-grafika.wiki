@@ -46,11 +46,11 @@ This week:
 - Added time parameter to function plotter
 - Fixed some camera bugs.
 
-Next week:
-- 
-
 ![week3](https://github.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/blob/master/weeks/week3.gif)
 ![week4](https://github.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/blob/master/weeks/week4.gif)
+
+Next week:
+- Implement function graph triangulation.
 
 
 
