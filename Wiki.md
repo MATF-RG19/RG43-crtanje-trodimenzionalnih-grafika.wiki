@@ -51,6 +51,15 @@ This week:
 
 Next week:
 - Implement function graph triangulation.
+- Add light and materials.
 
+## Week 5
+This week:
+- Replaced old plotter with new plotter that is based on lesson 5. This makes function graph triangulation easier. No changes to plotter grid except color;
+- Grid can now be turned on/off using key 'g';
+- Implemented light and materials. Graph points have color based on Z coordinate value where high value has red color and low value has blue color. Using 2*/pi*tg(|x|) function to convert R to [0, 1].
+
+![week5](https://github.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/blob/master/weeks/week5.gif)
+![week5_1](https://github.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/blob/master/weeks/week5_1.gif)
 
 
