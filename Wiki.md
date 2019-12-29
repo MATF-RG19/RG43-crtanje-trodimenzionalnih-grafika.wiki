@@ -107,4 +107,4 @@ This week:
 ![week7_1](https://github.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/blob/master/weeks/week7_1.gif)
 ![week7_2](https://github.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/blob/master/weeks/week7_2.png)
 
-\zeta(s) = \sum_{n=1}^\infty \frac{1}{n^s}
+_\zeta(s) = \sum_{n=1}^\infty \frac{1}{n^s}_
