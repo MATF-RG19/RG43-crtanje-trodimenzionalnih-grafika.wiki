@@ -95,7 +95,8 @@ Next week:
 - Optimized code (Predicate plotter is more precise now);
 - Fixed window scaling;
 - Refactored main file;
-- Implemented parameterization plotter;
+- Implemented parameterization plotter:
+    * <a href="https://www.codecogs.com/eqnedit.php?latex=f&space;:&space;R^3&space;\rightarrow&space;R^3,&space;f&space;=&space;f(u,&space;v,&space;t)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?f&space;:&space;R^3&space;\rightarrow&space;R^3,&space;f&space;=&space;f(u,&space;v,&space;t)" title="f : R^3 \rightarrow R^3, f = f(u, v, t)" /></a>
 - Implemented new feature: Change plotters using key 'K' (cyclic swap);
 - Implemented function plot swap using key 'N'.
 
