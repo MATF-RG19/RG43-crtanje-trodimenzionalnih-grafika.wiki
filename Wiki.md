@@ -9,9 +9,9 @@ This week:
 - Created Makefile;
 - Implemented support classes: utility::Vector (3D vector);
 - Implemented camera that moves on pressed keys 'A', 'W', 'S', 'D', zooms in on pressed key 'Z' and zooms out on pressed key 'X'. Camera movement is implemented using sphere parameterization:
-    * x = cos(alpha)*cos(beta)*distance;
-    * z = cos(alpha)*sin(beta)*distance;
-    * y = sin(alpha)*distance;   
+    * x = cos(alpha)*cos(beta)*distance,
+    * z = cos(alpha)*sin(beta)*distance,
+    * y = sin(alpha)*distance;
 
 - Created colors header file with list of macro colors.
 - Implemented axis and grid draw functions.
@@ -24,7 +24,13 @@ Next week:
 
 ## Week 2
 This week:
-- Implemented simple function plotter that plots only function grid. Function grid using lines sorted by x axis and lines sorted by y axis. Can plot only one function.
+- Implemented simple function plotter that plots function grid:
+    * Function grid is plotted using consecutive lines (GL_LINES),
+    * points are sorted by x axis (points_by_x) and by y axis (points_by_y),
+    * sorted points are divided in sets by calculating their y-coordinate position distance for x axis lines and
+      calculating their x-coordinate position distance for y axis lines. Two points belong to the same line only    
+      if they have same x-coordinate or if they have same y-coordinate;
+    * Only one function can be plotted.
 
 ![week2](https://github.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/blob/master/weeks/week2.gif)
 
