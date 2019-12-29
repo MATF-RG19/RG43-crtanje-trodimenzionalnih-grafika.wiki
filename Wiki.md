@@ -14,3 +14,23 @@ This week:
 
 Next week:
 - Implement simple function plotter.
+
+## Week 2
+This week:
+- Implemented simple function plotter that plots only function grid. Function grid using lines sorted by x axis and lines sorted by y axis. Can plot only one function.
+
+Next Week:
+- Implement Function struct;
+- Implement composite function plotter;
+- Add time parameter to function plotter;
+
+## Week 3
+This Week:
+- Implemented Composite Function plotter;
+- Didn't add time parameter to function plotter. 
+
+Next Week:
+- Add time parameter to function plotter.
+
+
+
