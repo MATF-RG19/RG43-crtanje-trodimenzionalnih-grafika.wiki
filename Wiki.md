@@ -9,7 +9,7 @@ This week:
 - Created Makefile;
 - Implemented support classes: utility::Vector (3D vector);
 - Implemented camera that moves on pressed keys 'A', 'W', 'S', 'D', zooms in on pressed key 'Z' and zooms out on pressed key 'X'. Camera movement is implemented using sphere parameterization:
-    * <a href="https://www.codecogs.com/eqnedit.php?latex=x&space;=&space;cos(\alpha)\cdot&space;cos(\beta)\cdot&space;r," target="_blank"><img src="https://latex.codecogs.com/gif.latex?x&space;=&space;cos(\alpha)\cdot&space;cos(\beta)\cdot&space;r," title="x = cos(\alpha)\cdot cos(\beta)\cdot r," /></a>
+    * <a href="https://www.codecogs.com/eqnedit.php?latex=x&space;=&space;cos(\alpha)\cdot&space;cos(\beta)\cdot&space;r," target="_blank"><img src="https://latex.codecogs.com/gif.latex?x&space;=&space;cos(\alpha)\cdot&space;cos(\beta)\cdot&space;r" title="x = cos(\alpha)\cdot cos(\beta)\cdot r," /></a>
     * <a href="https://www.codecogs.com/eqnedit.php?latex=z&space;=&space;cos(\alpha&space;)\cdot&space;sin(\beta&space;)\cdot&space;r" target="_blank"><img src="https://latex.codecogs.com/gif.latex?z&space;=&space;cos(\alpha&space;)\cdot&space;sin(\beta&space;)\cdot&space;r" title="z = cos(\alpha )\cdot sin(\beta )\cdot r" /></a>
     * <a href="https://www.codecogs.com/eqnedit.php?latex=y&space;=&space;sin(\alpha)\cdot&space;r" target="_blank"><img src="https://latex.codecogs.com/gif.latex?y&space;=&space;sin(\alpha)\cdot&space;r" title="y = sin(\alpha)\cdot r" /></a>
 
