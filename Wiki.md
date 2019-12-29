@@ -73,8 +73,8 @@ This week:
 - Replaced old plotter with new plotter that is based on lesson 5. This makes function graph triangulation easier. No changes to plotter grid except color or grid;
 - Grid can now be turned on/off using key 'g';
 - Implemented light and materials:
-    * Graph points have color based on Z coordinate value where high value has red color and low value has blue 
-      color Using p = 2*/pi*tan(x) function to convert R to [-1, 1] where red = p and blue = 1 - p;
+    * Graph points have color based on z-coordinate value where high value has red color and low value has blue 
+      color Using p = 2*/pi*tan(z) function to convert R to [-1, 1] where red = p and blue = 1 - p;
 
 ![week5](https://github.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/blob/master/weeks/week5.gif)
 
