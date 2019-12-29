@@ -119,3 +119,7 @@ This week:
 ![week7_2](https://github.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/blob/master/weeks/week7_2.png)
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=z&space;=&space;x" target="_blank"><img src="https://latex.codecogs.com/gif.latex?z&space;=&space;x" title="z = x" /></a>
+
+- Added green color to function plotter color fading:
+    * Red and blue color values from week 5 remain unchanged
+    * <a href="https://www.codecogs.com/eqnedit.php?latex=green&space;=&space;sin(\pi&space;\cdot&space;p)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?green&space;=&space;sin(\pi&space;\cdot&space;p)" title="green = sin(\pi \cdot p)" /></a>
