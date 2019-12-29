@@ -12,6 +12,8 @@ This week:
 - Created colors header file with list of macro colors.
 - Implemented axis and grid draw function.
 
+![week1](https://raw.githubusercontent.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/master/weeks/week1.gif)
+
 Next week:
 - Implement simple function plotter.
 
