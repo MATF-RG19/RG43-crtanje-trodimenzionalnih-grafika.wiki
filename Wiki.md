@@ -8,7 +8,7 @@ This week:
 - Created template for main file;
 - Created Makefile;
 - Implemented support classes (utility namespace ~ Vector);
-- Implemented camera that moves on A, W, S, D, zooms in on Z and zooms out on X. Camera movement is implemented using sphere parameterization:
+- Implemented camera that moves on pressed keys 'A', 'W', 'S', 'D', zooms in on pressed key 'Z' and zooms out on pressed key 'X'. Camera movement is implemented using sphere parameterization:
     * x = cos(alpha)*cos(beta)*distance;
     * z = cos(alpha)*sin(beta)*distance;
     * y = sin(alpha)*distance;   
