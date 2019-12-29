@@ -14,6 +14,10 @@ This week:
 
 ![week1](https://raw.githubusercontent.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/master/weeks/week1.gif)
 
+Next week: 
+- Implement simple user interface;
+- Implement parser(maybe);
+
 Next week:
 - Implement simple function plotter.
 
