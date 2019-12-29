@@ -26,8 +26,10 @@ Next week:
 This week:
 - Implemented simple function plotter that plots function grid:
     * Function grid is plotted using consecutive lines (GL_LINES),
-    * points are sorted by x axis (points_by_x) and by y axis (points_by_y),
-    * sorted points are divided in sets by calculating their y-coordinate position distance for lines parallel to 
+    * Points are generated using double for loop for x-coordinates and y-coordinates where z-coordinate is 
+      calculated using x-coordinate and y-coordinate: x = f(x, y),
+    * Points are sorted by x axis (points_by_x) and by y axis (points_by_y),
+    * Sorted points are divided in sets by calculating their y-coordinate position distance for lines parallel to 
       x-axis and calculating their x-coordinate position distance for lines parallel to y-axis. Two points belong 
       to the same line if and only if they have same x-coordinate or if they have same y-coordinate;
     * Only one function can be plotted.
