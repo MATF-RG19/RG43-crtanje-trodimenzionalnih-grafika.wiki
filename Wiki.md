@@ -14,7 +14,7 @@ This week:
     * y = sin(alpha)*distance;   
 
 - Created colors header file with list of macro colors.
-- Implemented axis and grid draw function.
+- Implemented axis and grid draw functions.
 
 ![week1](https://raw.githubusercontent.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/master/weeks/week1.gif)
 
