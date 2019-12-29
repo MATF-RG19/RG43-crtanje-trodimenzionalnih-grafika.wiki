@@ -9,9 +9,9 @@ This week:
 - Created Makefile;
 - Implemented support classes (utility namespace ~ Vector);
 - Implemented camera that moves on A, W, S, D, zooms in on Z and zooms out on X. Camera movement is implemented using sphere parameterization:
-        - x = cos(alpha)*cos(beta)*distance;
-        - z = cos(alpha)*sin(beta)*distance;
-        - y = sin(alpha)*distance;   
+* x = cos(alpha)*cos(beta)*distance;
+* z = cos(alpha)*sin(beta)*distance;
+* y = sin(alpha)*distance;   
 
 - Created colors header file with list of macro colors.
 - Implemented axis and grid draw function.
