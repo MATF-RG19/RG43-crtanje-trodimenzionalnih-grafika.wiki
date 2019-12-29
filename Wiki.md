@@ -27,7 +27,7 @@ This week:
 - Implemented simple function plotter that plots function grid:
     * Function grid is plotted using consecutive lines (GL_LINES),
     * Points are generated using double for loop for x-coordinates and y-coordinates where z-coordinate is 
-      calculated using x-coordinate and y-coordinate: x = <a href="https://www.codecogs.com/eqnedit.php?latex=x&space;=&space;f(x,&space;y)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?x&space;=&space;f(x,&space;y)" title="x = f(x, y)" /></a>,
+      calculated using x-coordinate and y-coordinate: <a href="https://www.codecogs.com/eqnedit.php?latex=x&space;=&space;f(x,&space;y)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?x&space;=&space;f(x,&space;y)" title="x = f(x, y)" /></a>,
     * Points are sorted by x axis (points_by_x) and by y axis (points_by_y),
     * Sorted points are divided in sets by calculating their y-coordinate position distance for lines parallel to 
       x-axis and calculating their x-coordinate position distance for lines parallel to y-axis. Two points belong 
