@@ -21,6 +21,8 @@ Next week:
 This week:
 - Implemented simple function plotter that plots only function grid. Function grid using lines sorted by x axis and lines sorted by y axis. Can plot only one function.
 
+![week2](https://github.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/blob/master/weeks/week2.gif)
+
 Next Week:
 - Implement Function struct;
 - Implement composite function plotter;
