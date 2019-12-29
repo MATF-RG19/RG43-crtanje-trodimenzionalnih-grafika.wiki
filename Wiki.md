@@ -19,6 +19,7 @@ This week:
 ![week1](https://raw.githubusercontent.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/master/weeks/week1.gif)
 
 Next week:
+- Reorganized and refactored files;
 - Implement simple function plotter.
 
 ## Week 2
