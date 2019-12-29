@@ -29,12 +29,25 @@ Next Week:
 - Add time parameter to function plotter;
 
 ## Week 3
+Delayed to week 4.
+
 This Week:
 - Implemented Composite Function plotter;
 - Didn't add time parameter to function plotter. 
 
 Next Week:
 - Add time parameter to function plotter.
+
+## Week 4
+This week:
+- Implemented window reshaping;
+- Implemented timer;
+- Modified plotter to plot functions using array of lambda functions;
+- Added time parameter to function plotter
+- Fixed some camera bugs.
+
+Next week:
+- 
 
 
 
