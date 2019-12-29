@@ -27,9 +27,9 @@ This week:
 - Implemented simple function plotter that plots function grid:
     * Function grid is plotted using consecutive lines (GL_LINES),
     * points are sorted by x axis (points_by_x) and by y axis (points_by_y),
-    * sorted points are divided in sets by calculating their y-coordinate position distance for x axis lines and
-      calculating their x-coordinate position distance for y axis lines. Two points belong to the same line only    
-      if they have same x-coordinate or if they have same y-coordinate;
+    * sorted points are divided in sets by calculating their y-coordinate position distance for lines parallel to 
+      x-axis and calculating their x-coordinate position distance for lines parallel to y-axis. Two points belong 
+      to the same line if and only if they have same x-coordinate or if they have same y-coordinate;
     * Only one function can be plotted.
 
 ![week2](https://github.com/MATF-RG19/RG43-crtanje-trodimenzionalnih-grafika/blob/master/weeks/week2.gif)
