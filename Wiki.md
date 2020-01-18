@@ -70,7 +70,7 @@ Next week:
 
 ## Week 5
 This week:
-- Replaced old plotter with new plotter that is based on lesson 5. This makes function graph triangulation easier. No changes to plotter grid except color or grid;
+- Replaced old plotter with new plotter that is based on lesson 5. This makes function graph triangulation easier. No changes to plotter grid except color of grid;
 - Grid can now be turned on/off using key 'g';
 - Implemented light and materials:
     * Graph points have color based on z-coordinate value where high value has red color and low value has blue 
